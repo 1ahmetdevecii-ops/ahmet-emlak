@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmet Emlak</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+
+/* ÜST BÖLÜM */
+header{
+    text-align:center;
+    padding:60px 20px;
+    background: rgba(0,0,0,0.4);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+header h1{
+    font-size:50px;
+    letter-spacing:2px;
+    text-shadow: 2px 2px 10px black;
+}
+
+header p{
+    font-size:18px;
+    opacity:0.8;
+}
+
+/* BUTON */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#00c6ff;
+    color:black;
+    font-weight:bold;
+    border-radius:30px;
+    text-decoration:none;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+    background:#00ffcc;
+}
+
+/* KARTLAR */
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:40px;
+    gap:20px;
+}
+
+.card{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    width:280px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.5);
+    transform: perspective(800px) rotateY(0deg);
+    transition:0.5s;
+}
+
+.card:hover{
+    transform: perspective(800px) rotateY(10deg) scale(1.05);
+}
+
+.card h3{
+    color:#00ffcc;
+}
+
+/* ALT */
+footer{
+    text-align:center;
+    padding:20px;
+    background: rgba(0,0,0,0.5);
+    margin-top:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>AHMET EMLAK</h1>
+    <p>Güvenilir | Hızlı | Profesyonel Gayrimenkul Hizmeti</p>
+
+    <a class="btn" href="tel:05511804507">📞 Hemen Ara</a>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Satılık Daireler</h3>
+        <p>Şehir merkezinde modern, yüksek değerli yatırım fırsatları.</p>
+    </div>
+
+    <div class="card">
+        <h3>Kiralık Evler</h3>
+        <p>Ailelere uygun, güvenli ve konforlu kiralık seçenekler.</p>
+    </div>
+
+    <div class="card">
+        <h3>Yatırım Fırsatları</h3>
+        <p>Değer kazanan bölgelerde profesyonel yatırım danışmanlığı.</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Ahmet Emlak | Tüm Hakları Saklıdır<br>
+    📞 0551 180 4507
+</footer>
+
+</body>
+</html>
